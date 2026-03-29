@@ -1,0 +1,37 @@
+{
+  "projectName": "snapcrawl",
+  "baseUrl": "http://localhost:3000/",
+  "outputDir": "output/snapcrawl",
+  "browser": "chromium",
+  "headless": true,
+  "waitUntil": "domcontentloaded",
+  "viewport": { "width": 1512, "height": 982 },
+  "recording": { "width": 1920, "height": 1080, "keepRawVideo": false },
+  "crawl": {
+    "enabled": true,
+    "maxPages": 35,
+    "maxDepth": 4,
+    "sameOrigin": true,
+    "includeQuery": false,
+    "waitAfterLoadMs": 500,
+    "excludePatterns": ["/logout", "/signout", "/delete"],
+    "viewports": [
+      { "name": "desktop-full", "width": 1440, "height": 1800, "fullPage": true },
+      { "name": "social-1200x627", "width": 1200, "height": 627, "fullPage": false },
+      { "name": "mobile", "width": 430, "height": 932, "fullPage": false }
+    ]
+  },
+  "workflow": {
+    "enabled": true,
+    "includeHoverSweep": true,
+    "scrollPerPage": true,
+    "scrollSteps": 4,
+    "perPagePauseMs": 500,
+    "actionPauseMs": 450,
+    "interactionLimitPerPage": 6,
+    "allowRiskyActions": false
+  },
+  "setupSteps": [
+    { "type": "wait", "ms": 400 }
+  ]
+}
