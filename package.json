@@ -6,6 +6,9 @@
   "bin": {
     "snapcrawl": "bin/cli.js"
   },
+  "scripts": {
+    "test": "node --test"
+  },
   "keywords": [
     "screenshot",
     "crawl",
